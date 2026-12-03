@@ -34,6 +34,7 @@ app.add_middleware(
     "http://localhost:4173",
     "http://127.0.0.1:4173",
     "https://drone-security-analyst-gamma.vercel.app",
+    "https://drone-security-analyst-hphwsvo20-suman-f510.vercel.app"
 ],
     allow_credentials=True,
     allow_methods=["*"],

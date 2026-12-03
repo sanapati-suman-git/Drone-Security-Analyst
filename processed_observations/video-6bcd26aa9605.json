@@ -1,0 +1,53 @@
+{
+    "video_id": "video-6bcd26aa9605",
+    "source_video": "video-6bcd26aa9605.mp4",
+    "total_frames": 2,
+    "successful_analyses": 2,
+    "failed_analyses": 0,
+    "observations": [
+        {
+            "timestamp_seconds": 0.0,
+            "objects": [
+                "Car",
+                "Person"
+            ],
+            "people_count": 1,
+            "vehicles": [
+                "SUV"
+            ],
+            "animals": [],
+            "activities": [
+                "Standing"
+            ],
+            "scene_description": "An aerial wide shot of a parking lot in a mountainous valley area surrounded by green vegetation and mountains, with several vehicles parked and a person standing near them.",
+            "uncertainties": [
+                "People and vehicles appear small due to the elevated distance of the camera."
+            ],
+            "frame_id": 0,
+            "image_path": "C:\\Users\\S Suman\\Downloads\\Drone-Security-Analyst\\extracted_frames\\uploads\\video-6bcd26aa9605\\frame_0000.jpg"
+        },
+        {
+            "timestamp_seconds": 9.97,
+            "objects": [
+                "Car",
+                "Person"
+            ],
+            "people_count": 2,
+            "vehicles": [
+                "SUV",
+                "Sedan"
+            ],
+            "animals": [],
+            "activities": [
+                "Standing"
+            ],
+            "scene_description": "An aerial shot of a mountain parking lot with several vehicles parked and people standing nearby, surrounded by mountainous terrain and vegetation.",
+            "uncertainties": [
+                "Distant people and vehicles are small and lack fine detail."
+            ],
+            "frame_id": 1,
+            "image_path": "C:\\Users\\S Suman\\Downloads\\Drone-Security-Analyst\\extracted_frames\\uploads\\video-6bcd26aa9605\\frame_0001.jpg"
+        }
+    ],
+    "failed_frames": []
+}

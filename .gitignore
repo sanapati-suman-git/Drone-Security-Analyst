@@ -6,3 +6,7 @@ __pycache__/
 .pytest_cache/
 .vscode/
 extracted_frames/
+uploads/
+frame-test.jpg
+uploaded-frame-test.jpg
+test-upload.txt

@@ -118,6 +118,71 @@ def initialize_database():
             ON telemetry(timestamp)
         """)
 
+        cursor.execute("""
+            CREATE TABLE IF NOT EXISTS uploaded_videos (
+                video_id TEXT PRIMARY KEY,
+                source_video TEXT NOT NULL,
+                original_name TEXT NOT NULL,
+                stored_name TEXT NOT NULL,
+                stored_path TEXT NOT NULL,
+                frame_dir TEXT,
+                observation_json_path TEXT,
+                mime_type TEXT,
+                file_size_bytes INTEGER,
+                duration_seconds REAL,
+                interval_seconds INTEGER NOT NULL DEFAULT 1,
+                status TEXT NOT NULL DEFAULT 'Uploaded',
+                stage TEXT,
+                progress REAL NOT NULL DEFAULT 0,
+                total_frames INTEGER NOT NULL DEFAULT 0,
+                successful_analyses INTEGER NOT NULL DEFAULT 0,
+                failed_analyses INTEGER NOT NULL DEFAULT 0,
+                error_details TEXT,
+                created_at TEXT NOT NULL,
+                updated_at TEXT NOT NULL,
+                completed_at TEXT
+            )
+        """)
+
+        cursor.execute("""
+            CREATE TABLE IF NOT EXISTS processing_jobs (
+                job_id TEXT PRIMARY KEY,
+                video_id TEXT NOT NULL,
+                status TEXT NOT NULL,
+                stage TEXT,
+                progress REAL NOT NULL DEFAULT 0,
+                error_details TEXT,
+                created_at TEXT NOT NULL,
+                updated_at TEXT NOT NULL,
+                FOREIGN KEY(video_id) REFERENCES uploaded_videos(video_id)
+            )
+        """)
+
+        cursor.execute("""
+            CREATE TABLE IF NOT EXISTS frame_processing_failures (
+                failure_id INTEGER PRIMARY KEY AUTOINCREMENT,
+                video_id TEXT NOT NULL,
+                frame_id INTEGER,
+                timestamp_seconds REAL,
+                error TEXT NOT NULL,
+                created_at TEXT NOT NULL,
+                UNIQUE(video_id, frame_id)
+            )
+        """)
+
+        cursor.execute("""
+            CREATE INDEX IF NOT EXISTS idx_observations_source
+            ON video_observations(source_video)
+        """)
+        cursor.execute("""
+            CREATE INDEX IF NOT EXISTS idx_video_alerts_source
+            ON video_alerts(source_video, timestamp_seconds)
+        """)
+        cursor.execute("""
+            CREATE INDEX IF NOT EXISTS idx_uploaded_videos_status
+            ON uploaded_videos(status)
+        """)
+
         connection.commit()
         print("Database initialized successfully!")
 

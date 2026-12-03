@@ -21,9 +21,9 @@
             "activities": [
                 "Person walking"
             ],
-            "scene_description": "An outdoor parking lot and sidewalk area under an overcast sky, with several parked and moving vehicles and one person walking on the left sidewalk.",
+            "scene_description": "An outdoor parking lot with multiple parked and driving cars, a person walking on the sidewalk near a storefront, and overcast skies.",
             "uncertainties": [
-                "Distant vehicles and background details are slightly unclear due to distance and lighting conditions."
+                "Distant vehicles and individuals are partially obscured by distance and lighting conditions."
             ],
             "frame_id": 0,
             "image_path": "extracted_frames\\frame_0000.jpg"
@@ -38,7 +38,6 @@
             ],
             "people_count": 2,
             "vehicles": [
-                "Car",
                 "Sedan",
                 "SUV"
             ],
@@ -46,9 +45,9 @@
             "activities": [
                 "Person walking"
             ],
-            "scene_description": "An outdoor parking lot and sidewalk area under an overcast sky with multiple parked and driving cars, and two people walking on the sidewalk.",
+            "scene_description": "An outdoor parking lot and roadway under an overcast sky, with multiple parked and moving cars, and a couple of people walking on the sidewalk on the left.",
             "uncertainties": [
-                "Distant objects and vehicle types further back in the lot are unclear due to distance."
+                "Distant vehicles and license plates are unclear."
             ],
             "frame_id": 1,
             "image_path": "extracted_frames\\frame_0001.jpg"
@@ -62,16 +61,17 @@
             ],
             "people_count": 2,
             "vehicles": [
-                "Car",
-                "SUV"
+                "Sedan",
+                "SUV",
+                "Car"
             ],
             "animals": [],
             "activities": [
                 "Person walking"
             ],
-            "scene_description": "An outdoor parking lot or drive lane with several cars, an SUV, and pedestrians walking near the sidewalk on an overcast day.",
+            "scene_description": "An outdoor parking lot and roadway on an overcast day with multiple cars parked or driving, and people walking along the sidewalk.",
             "uncertainties": [
-                "Some distant vehicles are partially obscured."
+                "Distant license plates and vehicle models are unclear."
             ],
             "frame_id": 2,
             "image_path": "extracted_frames\\frame_0002.jpg"
@@ -92,9 +92,9 @@
             "activities": [
                 "Person walking"
             ],
-            "scene_description": "An outdoor parking lot or commercial street scene with multiple parked and moving vehicles, and a person walking on the sidewalk.",
+            "scene_description": "An outdoor parking lot or street scene under an overcast sky with multiple parked and moving cars, and pedestrians walking near a storefront.",
             "uncertainties": [
-                "Some distant vehicles are partially obscured or indistinct."
+                "Some distant vehicles are partially obscured or unclear."
             ],
             "frame_id": 3,
             "image_path": "extracted_frames\\frame_0003.jpg"
@@ -105,22 +105,22 @@
                 "Person",
                 "Car",
                 "SUV",
-                "Taxi"
+                "Sedan"
             ],
             "people_count": 2,
             "vehicles": [
                 "Sedan",
                 "SUV",
-                "Taxi"
+                "Car"
             ],
             "animals": [],
             "activities": [
                 "Person standing",
                 "Cars parked and driving"
             ],
-            "scene_description": "An outdoor parking lot and roadway in front of a commercial building, with several parked and moving cars, and two people visible near the storefront.",
+            "scene_description": "An outdoor parking lot and roadway area with parked and moving cars, and two visible pedestrians on the left side.",
             "uncertainties": [
-                "Some distant vehicles are partially obscured or unclear."
+                "Details of distant vehicles and people are unclear due to distance."
             ],
             "frame_id": 4,
             "image_path": "extracted_frames\\frame_0004.jpg"
@@ -132,6 +132,7 @@
                 "Car",
                 "SUV",
                 "Pole",
+                "Light post",
                 "Building"
             ],
             "people_count": 2,
@@ -141,11 +142,12 @@
             ],
             "animals": [],
             "activities": [
-                "Person standing"
+                "Person standing",
+                "Person walking"
             ],
-            "scene_description": "An outdoor parking lot and roadway with parked and moving vehicles, a person standing near the road, and storefronts in the background.",
+            "scene_description": "An outdoor parking lot with multiple parked and moving vehicles, light posts, and a couple of individuals walking near the storefronts under an overcast sky.",
             "uncertainties": [
-                "Some distant vehicles and license plates are unclear due to distance and lighting conditions."
+                "Some distant vehicles and license plates are unclear."
             ],
             "frame_id": 5,
             "image_path": "extracted_frames\\frame_0005.jpg"
@@ -165,12 +167,11 @@
             ],
             "animals": [],
             "activities": [
-                "Person walking",
-                "Vehicles parked or driving"
+                "Person walking"
             ],
-            "scene_description": "A parking lot area on an overcast day with parked and moving vehicles, and pedestrians visible.",
+            "scene_description": "A parking lot on an overcast day with parked and moving vehicles, and people visible.",
             "uncertainties": [
-                "Distant vehicles and individuals are partially obscured."
+                "Some distant vehicles are partially obscured or unclear."
             ],
             "frame_id": 6,
             "image_path": "extracted_frames\\frame_0006.jpg"
@@ -180,7 +181,8 @@
             "objects": [
                 "Person",
                 "Car",
-                "SUV"
+                "SUV",
+                "Taxi"
             ],
             "people_count": 2,
             "vehicles": [
@@ -192,9 +194,9 @@
             "activities": [
                 "Person walking"
             ],
-            "scene_description": "An outdoor parking lot and roadway scene under an overcast sky, showing parked and moving vehicles with a person walking across the lane.",
+            "scene_description": "An outdoor parking lot and roadway next to a commercial building under an overcast sky, with multiple parked and moving vehicles and pedestrians visible.",
             "uncertainties": [
-                "Distant objects and vehicle models are partially obscured."
+                "Some distant vehicles and people are small and lack fine detail."
             ],
             "frame_id": 7,
             "image_path": "extracted_frames\\frame_0007.jpg"
@@ -206,7 +208,7 @@
                 "Car",
                 "SUV"
             ],
-            "people_count": 2,
+            "people_count": 1,
             "vehicles": [
                 "Sedan",
                 "SUV"
@@ -215,9 +217,9 @@
             "activities": [
                 "Person walking"
             ],
-            "scene_description": "An outdoor parking lot on an overcast day with multiple parked and moving cars, and a person walking across the asphalt area.",
+            "scene_description": "An outdoor parking lot on an overcast day with multiple parked cars and a person walking across the paved area.",
             "uncertainties": [
-                "Distant vehicles and background details are slightly unclear due to distance and lighting conditions."
+                "Facial features and identity of the person are not clearly visible due to distance."
             ],
             "frame_id": 8,
             "image_path": "extracted_frames\\frame_0008.jpg"
@@ -233,17 +235,17 @@
             "people_count": 2,
             "vehicles": [
                 "Car",
-                "SUV",
-                "Van"
+                "Van",
+                "SUV"
             ],
             "animals": [],
             "activities": [
                 "Person standing",
                 "Person walking"
             ],
-            "scene_description": "An outdoor parking lot with multiple parked cars and people present on an overcast day.",
+            "scene_description": "An outdoor parking lot with multiple parked cars and a person walking across the asphalt.",
             "uncertainties": [
-                "Some distant vehicles are partially obscured or unclear."
+                "Some distant vehicles are partially obscured or too far to clearly identify model types."
             ],
             "frame_id": 9,
             "image_path": "extracted_frames\\frame_0009.jpg"
@@ -259,16 +261,17 @@
             "people_count": 2,
             "vehicles": [
                 "Minivan",
-                "SUV",
-                "Sedan"
+                "Car",
+                "SUV"
             ],
             "animals": [],
             "activities": [
-                "Standing"
+                "Person standing",
+                "Driving"
             ],
-            "scene_description": "A security camera view of an outdoor parking lot and roadway on an overcast day, showing several parked and moving vehicles along with a few distant people.",
+            "scene_description": "A parking lot scene with multiple parked and moving vehicles, including a dark minivan in the foreground and a person standing near other cars.",
             "uncertainties": [
-                "Distant objects and people are small and lack clear detail."
+                "Some distant vehicles and people are partially obscured or unclear."
             ],
             "frame_id": 10,
             "image_path": "extracted_frames\\frame_0010.jpg"
@@ -277,22 +280,25 @@
             "timestamp_seconds": 22,
             "objects": [
                 "Car",
-                "Minivan",
+                "Van",
                 "SUV",
                 "Pole",
-                "Building"
+                "Building",
+                "Person"
             ],
-            "people_count": 0,
+            "people_count": 1,
             "vehicles": [
-                "Minivan",
-                "SUV",
-                "Car"
+                "Van",
+                "Car",
+                "SUV"
             ],
             "animals": [],
-            "activities": [],
-            "scene_description": "A parking lot or driveway with several parked and moving vehicles under an overcast sky.",
+            "activities": [
+                "Person standing"
+            ],
+            "scene_description": "A parking lot area with several vehicles parked and moving, a commercial building on the left, and an overcast sky.",
             "uncertainties": [
-                "Vehicle motion cannot be confirmed from a single static frame."
+                "Some distant vehicles are partially obscured or indistinct."
             ],
             "frame_id": 11,
             "image_path": "extracted_frames\\frame_0011.jpg"
@@ -314,9 +320,9 @@
                 "Person standing",
                 "Person walking"
             ],
-            "scene_description": "A view of a parking lot with several parked cars and SUVs, and people visible in the distance and near vehicles.",
+            "scene_description": "A view of a large parking lot with multiple parked cars and SUVs, and people visible in the distance and near vehicles under an overcast sky.",
             "uncertainties": [
-                "Distant objects and people are small and lack detail."
+                "Distant objects and individuals are unclear due to distance and lighting conditions."
             ],
             "frame_id": 12,
             "image_path": "extracted_frames\\frame_0012.jpg"

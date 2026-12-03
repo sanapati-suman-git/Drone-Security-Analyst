@@ -1,9 +1,15 @@
 
 import cv2
 from pathlib import Path
+from typing import Callable
 
 
-def extract_video_frames(video_path: str, output_dir: str, interval_seconds: int = 2):
+def extract_video_frames(
+    video_path: str,
+    output_dir: str,
+    interval_seconds: int = 1,
+    progress_callback: Callable[[float], None] | None = None,
+):
     """
     Extract frames from a video at regular time intervals.
 
@@ -11,6 +17,7 @@ def extract_video_frames(video_path: str, output_dir: str, interval_seconds: int
         video_path: Path to the input video.
         output_dir: Folder where extracted frames will be saved.
         interval_seconds: Extract one frame every N seconds.
+        progress_callback: Optional callback receiving extraction progress from 0 to 1.
 
     Returns:
         List of dictionaries containing frame information.
@@ -37,40 +44,55 @@ def extract_video_frames(video_path: str, output_dir: str, interval_seconds: int
         raise ValueError("Invalid video FPS.")
 
     duration = total_frames / fps
-    frame_interval = int(fps * interval_seconds)
+    if interval_seconds <= 0:
+        video.release()
+        raise ValueError("Frame extraction interval must be greater than zero.")
+    if total_frames <= 0:
+        video.release()
+        raise ValueError("Video contains no frames.")
+
+    frame_interval = max(1, int(fps * interval_seconds))
+    sample_count = (total_frames + frame_interval - 1) // frame_interval
+    callback_interval = max(1, sample_count // 50)
 
     extracted_frames = []
-    frame_number = 0
-    saved_count = 0
+    try:
+        for sample_index, frame_number in enumerate(
+            range(0, total_frames, frame_interval)
+        ):
+            video.set(cv2.CAP_PROP_POS_FRAMES, frame_number)
+            success, frame = video.read()
+            if not success:
+                if progress_callback and (
+                    (sample_index + 1) % callback_interval == 0
+                    or sample_index + 1 == sample_count
+                ):
+                    progress_callback((sample_index + 1) / sample_count)
+                continue
 
-    while True:
-        success, frame = video.read()
-
-        if not success:
-            break
-
-        if frame_number % frame_interval == 0:
+            frame_id = len(extracted_frames)
             timestamp_seconds = frame_number / fps
-
-            output_path = output_dir / f"frame_{saved_count:04d}.jpg"
-
-            cv2.imwrite(str(output_path), frame)
+            output_path = output_dir / f"frame_{frame_id:04d}.jpg"
+            if not cv2.imwrite(str(output_path), frame):
+                raise OSError(f"Unable to save extracted frame: {output_path}")
 
             extracted_frames.append({
-                "frame_id": saved_count,
+                "frame_id": frame_id,
                 "timestamp_seconds": round(timestamp_seconds, 2),
                 "image_path": str(output_path)
             })
 
-            saved_count += 1
-
-        frame_number += 1
-
-    video.release()
+            if progress_callback and (
+                (sample_index + 1) % callback_interval == 0
+                or sample_index + 1 == sample_count
+            ):
+                progress_callback((sample_index + 1) / sample_count)
+    finally:
+        video.release()
 
     print(f"Video duration: {duration:.2f} seconds")
     print(f"FPS: {fps}")
     print(f"Total original frames: {total_frames}")
-    print(f"Extracted frames: {saved_count}")
+    print(f"Extracted frames: {len(extracted_frames)}")
 
     return extracted_frames

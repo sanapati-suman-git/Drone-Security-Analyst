@@ -1,0 +1,90 @@
+{
+    "video_id": "video-15f535857734",
+    "source_video": "video-15f535857734.mp4",
+    "total_frames": 3,
+    "successful_analyses": 3,
+    "failed_analyses": 0,
+    "observations": [
+        {
+            "timestamp_seconds": 0.0,
+            "objects": [
+                "Person",
+                "Car",
+                "SUV",
+                "Sedan"
+            ],
+            "people_count": 1,
+            "vehicles": [
+                "Sedan",
+                "SUV"
+            ],
+            "animals": [],
+            "activities": [
+                "Person walking"
+            ],
+            "scene_description": "A view of a parking lot and roadway adjacent to a building on an overcast day, with a single person walking on the sidewalk and multiple cars parked and on the road.",
+            "uncertainties": [
+                "Some distant vehicles are partially obscured or unclear due to distance."
+            ],
+            "frame_id": 0,
+            "image_path": "C:\\Users\\S Suman\\Downloads\\Drone-Security-Analyst\\extracted_frames\\uploads\\video-15f535857734\\frame_0000.jpg"
+        },
+        {
+            "timestamp_seconds": 10.0,
+            "objects": [
+                "Person",
+                "Car",
+                "SUV",
+                "Sedan",
+                "Lamp post",
+                "Building"
+            ],
+            "people_count": 2,
+            "vehicles": [
+                "Car",
+                "SUV",
+                "Sedan"
+            ],
+            "animals": [],
+            "activities": [
+                "Person standing",
+                "Person walking"
+            ],
+            "scene_description": "A security camera view of an outdoor parking lot and sidewalk area during daytime. Multiple cars are parked or moving, and two people are visible near the roadway.",
+            "uncertainties": [
+                "Some distant vehicles and background details are partially obscured."
+            ],
+            "frame_id": 1,
+            "image_path": "C:\\Users\\S Suman\\Downloads\\Drone-Security-Analyst\\extracted_frames\\uploads\\video-15f535857734\\frame_0001.jpg"
+        },
+        {
+            "timestamp_seconds": 20.0,
+            "objects": [
+                "Car",
+                "Minivan",
+                "SUV",
+                "Person",
+                "Light pole",
+                "Building"
+            ],
+            "people_count": 2,
+            "vehicles": [
+                "Minivan",
+                "SUV",
+                "Car"
+            ],
+            "animals": [],
+            "activities": [
+                "Vehicles parked and on roadway",
+                "People standing/walking near buildings and vehicles"
+            ],
+            "scene_description": "A parking lot and road area near commercial buildings under an overcast sky, with multiple vehicles and light poles present.",
+            "uncertainties": [
+                "Some distant vehicles and people are small and lack fine detail."
+            ],
+            "frame_id": 2,
+            "image_path": "C:\\Users\\S Suman\\Downloads\\Drone-Security-Analyst\\extracted_frames\\uploads\\video-15f535857734\\frame_0002.jpg"
+        }
+    ],
+    "failed_frames": []
+}

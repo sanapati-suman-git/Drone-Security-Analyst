@@ -108,7 +108,7 @@ The test used synthetic records and an indexed in-memory SQLite database. It mea
 
 ## 8. Known Limitations
 
-- Video analysis uses sampled frames at two-second intervals.
+- Uploaded video analysis samples one frame per second across the full clip; it does not analyze every source frame.
 - The sample video is fixed-view parking-lot footage, not actual drone footage.
 - Drone telemetry is synthetic.
 - The restricted-zone observation is simulated.
